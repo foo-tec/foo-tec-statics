@@ -1,0 +1,1 @@
+# foo-tec-statics
